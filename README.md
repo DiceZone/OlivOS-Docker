@@ -1,6 +1,6 @@
 # OlivOS-Docker
 
-用于在 linux 上使用 docker-compose 快速组装 [OlivOS](https://github.com/OlivOS-Team/OlivOS) + [Napcat](https://github.com/NapNeko/NapCatQQ) 或 [LLBot](https://github.com/LLOneBot/LuckyLilliaBot)
+用于在 linux 上使用 docker-compose 快速组装 [OlivOS](https://github.com/OlivOS-Team/OlivOS) + [Napcat](https://github.com/NapNeko/NapCatQQ) 或 [LLBot](https://github.com/LuckyLilliaDev/LuckyLilliaBot)
 
 支援amd64/arm64版本
 
